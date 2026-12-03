@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ribbo · Confidentialité / Privacy</title>
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Bricolage+Grotesque:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --papier:#f8ece8; --carte:#fffaf7; --vert:#2f5a43; --rose:#e48aa0; --texte:#3a2f2d; --doux:#7a6a66; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--papier); color:var(--texte); font:17px/1.6 "Bricolage Grotesque", system-ui, sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:40px 22px 60px; }
+  header { display:flex; align-items:center; gap:16px; margin-bottom:8px; }
+  header img { width:64px; height:64px; border-radius:15px; box-shadow:0 4px 14px rgba(47,90,67,.25); }
+  h1 { font-family:Fraunces, Georgia, serif; font-weight:500; font-size:34px; margin:0; color:var(--vert); }
+  .langues { margin:18px 0 26px; display:flex; gap:8px; }
+  .langues button { font:inherit; font-size:15px; border:1.5px solid var(--vert); background:transparent; color:var(--vert);
+    border-radius:999px; padding:5px 16px; cursor:pointer; }
+  .langues button[aria-pressed="true"] { background:var(--vert); color:#fbf3ea; }
+  .resume { background:var(--carte); border-left:5px solid var(--rose); border-radius:14px; padding:18px 20px; margin-bottom:28px;
+    font-family:Fraunces, Georgia, serif; font-size:20px; font-style:italic; color:var(--vert); }
+  h2 { font-family:Fraunces, Georgia, serif; font-weight:500; font-size:22px; color:var(--vert); margin:30px 0 8px; }
+  ul { padding-left:20px; } li { margin:4px 0; }
+  .date { color:var(--doux); font-size:14px; margin-top:36px; }
+  a { color:var(--vert); }
+  [data-lang] { display:none; } body.fr [data-lang="fr"], body.en [data-lang="en"] { display:block; }
+</style>
+</head>
+<body class="fr">
+<main>
+  <header><img src="icon.png" alt=""><h1>Ribbo</h1></header>
+  <div class="langues">
+    <button data-set="fr" aria-pressed="true">Français</button>
+    <button data-set="en" aria-pressed="false">English</button>
+  </div>
+
+  <!-- ================= FRANÇAIS ================= -->
+  <section data-lang="fr">
+    <p class="resume">Ribbo ne collecte aucune donnée personnelle. Tes livres, tes citations et ta progression restent sur ton iPad.</p>
+
+    <h2>Ce qui reste sur ton appareil</h2>
+    <p>Tout ce que tu crées dans Ribbo est enregistré uniquement sur ton iPad : les livres que tu importes, ta page en cours,
+      tes étagères, tes marque-pages, tes mots surlignés, tes citations, ton défi de lecture et tes réglages.
+      Ribbo n'a ni compte, ni serveur : nous ne voyons jamais ces informations. Si tu supprimes l'app, elles sont effacées.</p>
+
+    <h2>Ce que Ribbo ne fait pas</h2>
+    <ul>
+      <li>Pas de compte ni d'inscription.</li>
+      <li>Pas de publicité, pas de pistage, pas de statistiques d'utilisation.</li>
+      <li>Aucune donnée vendue ou partagée.</li>
+    </ul>
+
+    <h2>Quand Ribbo se connecte à Internet</h2>
+    <p>Pour quelques fonctions, l'app envoie une recherche à des services publics et gratuits, sans aucune information sur toi :</p>
+    <ul>
+      <li><strong>Couverture et résumé d'un livre</strong> : le titre et l'auteur sont envoyés à Open Library, Google Books et Wikipédia.</li>
+      <li><strong>Définition d'un mot</strong> : le mot choisi est envoyé au Wiktionnaire.</li>
+    </ul>
+    <p>Comme pour tout site web, ces services peuvent voir l'adresse IP de la connexion. Leurs propres règles s'appliquent :
+      <a href="https://archive.org/about/terms.php">Open Library</a>,
+      <a href="https://policies.google.com/privacy">Google</a>,
+      <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia (Wikipédia, Wiktionnaire)</a>.</p>
+
+    <h2>Achats</h2>
+    <p>L'achat de Ribbo Pro passe entièrement par l'App Store d'Apple. Nous ne recevons ni ton nom, ni ton moyen de paiement.</p>
+
+    <h2>Rappels</h2>
+    <p>Le rappel quotidien du défi est une notification préparée sur ton iPad. Rien n'est envoyé ailleurs.
+      Tu peux le couper dans l'app ou dans les Réglages de l'iPad.</p>
+
+    <h2>Enfants</h2>
+    <p>Ribbo ne collecte aucune donnée, y compris pour les enfants.</p>
+
+    <h2>Contact</h2>
+    <p>Une question ? Écris à <a href="mailto:chouillustration@gmail.com">chouillustration@gmail.com</a>.</p>
+
+    <p class="date">Mise à jour : 3 décembre 2026</p>
+  </section>
+
+  <!-- ================= ENGLISH ================= -->
+  <section data-lang="en">
+    <p class="resume">Ribbo doesn't collect any personal data. Your books, quotes and progress stay on your iPad.</p>
+
+    <h2>What stays on your device</h2>
+    <p>Everything you create in Ribbo is stored only on your iPad: the books you import, your current page, your shelves,
+      bookmarks, highlighted words, quotes, reading challenge and settings. Ribbo has no account and no server: we never see
+      this information. If you delete the app, it is erased.</p>
+
+    <h2>What Ribbo doesn't do</h2>
+    <ul>
+      <li>No account, no sign-up.</li>
+      <li>No ads, no tracking, no usage analytics.</li>
+      <li>No data sold or shared.</li>
+    </ul>
+
+    <h2>When Ribbo goes online</h2>
+    <p>For a few features, the app sends a search to free public services, with no information about you:</p>
+    <ul>
+      <li><strong>Book cover and summary</strong>: the title and author are sent to Open Library, Google Books and Wikipedia.</li>
+      <li><strong>Word definition</strong>: the chosen word is sent to Wiktionary.</li>
+    </ul>
+    <p>As with any website, these services can see the connection's IP address. Their own policies apply:
+      <a href="https://archive.org/about/terms.php">Open Library</a>,
+      <a href="https://policies.google.com/privacy">Google</a>,
+      <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia (Wikipedia, Wiktionary)</a>.</p>
+
+    <h2>Purchases</h2>
+    <p>Buying Ribbo Pro goes entirely through Apple's App Store. We never receive your name or payment details.</p>
+
+    <h2>Reminders</h2>
+    <p>The daily challenge reminder is a notification scheduled on your iPad. Nothing is sent anywhere else.
+      You can turn it off in the app or in the iPad's Settings.</p>
+
+    <h2>Children</h2>
+    <p>Ribbo collects no data, including from children.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Write to <a href="mailto:chouillustration@gmail.com">chouillustration@gmail.com</a>.</p>
+
+    <p class="date">Last updated: December 3, 2026</p>
+  </section>
+</main>
+<script>
+  function setLang(l) {
+    document.body.className = l; document.documentElement.lang = l;
+    document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
+  }
+  document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => setLang(b.dataset.set));
+  const q = new URLSearchParams(location.search).get('lang');
+  setLang(q === 'en' || q === 'fr' ? q : (navigator.language || 'fr').startsWith('fr') ? 'fr' : 'en');
+</script>
+</body>
+</html>
